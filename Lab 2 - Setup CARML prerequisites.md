@@ -143,7 +143,7 @@ In **CARML**, you can't work directly in the `main` branch, so the first action 
 
     <img src="./media/PreReqGitHub/carmlMain.png" alt="Repository main" height="240">
 
-1. Select the `Fork` button on the top right and select the organization you'd like to fork into. For this lab we recommend to use your own organization as this insures you will have all the permissions you need.
+1. Select the `Fork` button on the top right and select the organization you'd like to fork into. For this lab we recommend to use your own organization as this ensures you will have all the permissions you need.
 
     <img src="./media/PreReqGitHub/carmlFork.png" alt="Repository Fork" height="180">
 
@@ -161,7 +161,7 @@ Now you need to configure several secrets that are leveraged by the solution's w
 
 To do that you have to perform the following steps in sequence:
 
-1. Navigate to the repository's `settings`
+1. Navigate to the repository's `Settings`
 
     <img src="./media/PreReqGitHub/forkSettings.png" alt="Navigate to settings" height="100">
 
@@ -269,7 +269,9 @@ To this end, the trigger is set up to look for any changes in the `main` branch 
 
 As you don't want to accidentally trigger any pipelines, you should hence create a branch to perform your tasks on throughout the rest of the lab.
 
-To do so, navigate back to your local Visual Studio code, navigate to the `Terminal` to the bottom, and execute the following PowerShell commands:
+1. To do so, navigate back to your local Visual Studio code and select the PowerShell `Terminal` that should be open on the lower end of VSCode. If `Terminal` is not in sight, you can alternatively open it by expanding the `Terminal`-dropdown on the top, and selecting `New Terminal`
+
+1. Now, execute the following PowerShell commands:
 
 ```PowerShell
 git checkout -b 'carmlLab'
