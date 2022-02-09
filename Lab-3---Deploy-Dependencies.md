@@ -133,7 +133,7 @@ Usually, the dependency workflow would not run frequently, but only when new mod
 
 # Step 4 - What you will deploy
 
-In order to successfully deploy and test all modules in your desired environment some modules have to have resources deployed beforehand. Since also dependency resources are in turn subject to dependencies with each other, resources are deployed in the following grouped order.
+Eventhough resources in the dependency workflow are needed for other resources to be successfully deployed, dependency resources are in turn subject to dependencies with each other. It is because of this that dependency resources are deployed in the following grouped order.
 
 **First level resources**: resource groups leveraged by all modules. Once instance is deployed:
 - `validation-rg`: The resource group to which resources are deployed by default during the test deployment phase. This same resource group is also the one hosting the dependencies.
