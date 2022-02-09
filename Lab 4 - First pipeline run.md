@@ -11,11 +11,11 @@ In this LAB you will explore how a module runs through the first two pipeline st
 
 After this preparation phase, we're sure you would like to see some Action(s)!
 
-1. Click on `Actions`.
+1. Click on `Actions`
 
     <img src="./media/FirstPipelineRun/actions-menu.png" alt="Actions menu" height="100">
 
-1. Look for the `Network: RouteTables` workflow.
+1. Look for the `Network: RouteTables` workflow
 
     <img src="./media/FirstPipelineRun/actionSelection.png" alt="Actions selection" height="100">
 
@@ -29,23 +29,23 @@ After this preparation phase, we're sure you would like to see some Action(s)!
 
     <img src="./media/FirstPipelineRun/routeTablePesterTests.png" alt="Pester pipeline" height="500">
 
-1. If you click on the `Pester tests` job, GitHub opens the log of the selected job and you can see the tests that it is running.
+1. If you click on the `Pester tests` job, GitHub opens the log of the selected job and you can see the tests that it is running
 
     <img src="./media/FirstPipelineRun/routeTablePesterLog.png" alt="Pester log" height="500">
 
-1. Once the `Pester tests` job concluded successfully, the `Deployment tests` job will start and test the parameter file referenced by the pipeline job (`parameters.json`). In sequence, the job executes 3 fundamental tasks:
-- Run a static Test-Az*Deployment using both the module's `deploy.json` and the aforementioned parameter file.
-- Run an actually deployment against the Azure environment specified through the credentials set up in Lab 2.
-- Remove set resources once the deployment concluded.
+1. Once the `Pester tests` job concluded successfully, the `Deployment tests` job will start and test the parameter file referenced by the pipeline job (`parameters.json`). In sequence, the job executes 3 fundamental tasks
+- Run a static Test-Az*Deployment using both the module's `deploy.json` and the aforementioned parameter file
+- Run an actually deployment against the Azure environment specified through the credentials set up in Lab 2
+- Remove set resources once the deployment concluded
 
     <img src="./media/FirstPipelineRun/routeTableDeployment.png" alt="Deployment pipeline" height="500">
 
-1. If you click on the `Deployment tests` job, GitHub opens the log of the selected job and you can see the deployment that it is running.
+1. If you click on the `Deployment tests` job, GitHub opens the log of the selected job and you can see the deployment that it is running
 
     <img src="./media/FirstPipelineRun/routeTableDeploymentLog.png" alt="Deployment log" height="500">
 
 2. While the deployment is running, you can take a look at the Azure portal. You will notice that a resource group named `validation-rg` has been created, and also, that a route table was created inside it.
-   > Note: The pipeline operates fairly quickly, so it can happen that the route table was already removed by the time you open the resource group.
+   > Note: The pipeline operates fairly quickly, so it can happen that the route table was already removed by the time you open the resource group
       
     <img src="./media/FirstPipelineRun/routeTableAzure.png" alt="Route table in Azure" height="500">
 

@@ -1,4 +1,4 @@
-In order to successfully deploy and test all modules in your desired environment some modules need to have resources deployed beforehand. In this lab you will deploy the modules' dependencies by manually triggering the **dependency pipeline**.
+In order to successfully deploy and test all modules in your desired environment some modules have to have resources deployed beforehand. In this lab you will deploy the modules' dependencies by manually triggering the **dependency pipeline**.
 
 ### _Navigation_
 - [Step 1 - Add a dependency](#step-1---add-a-dependency)
@@ -14,11 +14,11 @@ Together with the resource modules pipelines, we are providing a dependency pipe
 
 As part of a later lab you will need an additional dependency, a proximity placement group, that is currently not part of the dependency pipeline. For this purpose, perform the following tasks to add the new dependency.
 
-1. In your local VSCode, navigate to the dependencies compute folder.
+1. In your local VSCode, navigate to the dependencies compute folder
 
     <img src="./media/Lab3/dependencyCompute.png" alt="Compute folder" height="250">
 
-1. Add a new folder `proximityPlacementGroups`.
+1. Add a new folder `proximityPlacementGroups`
 
     <img src="./media/Lab3/depNewFolder.png" alt="PPG folder" height="80">
 
@@ -30,7 +30,7 @@ As part of a later lab you will need an additional dependency, a proximity place
 
    > ***Note:*** The file's full path should match `utilities\pipelines\dependencies\Microsoft.Compute\proximityPlacementGroups\parameters\parameters.json`. 
 
-3. Add the below snippet to the file.
+3. Add the below snippet to the file
 
     ```json
     {
@@ -44,7 +44,7 @@ As part of a later lab you will need an additional dependency, a proximity place
     }
     ```
 
-4. Navigate to the dependency pipeline in path `.github\workflows\platform.dependencies.yml`.
+4. Navigate to the dependency pipeline in path `.github\workflows\platform.dependencies.yml`
 
     <img src="./media/Lab3/dependenciesWorkflow.png" alt="Dependencies workflow" height="220">
 
@@ -90,15 +90,15 @@ Now that the new dependency is implemented, you can upload your changes to GitHu
 
     <img src="./media/Lab3/gitInit.png" alt="Open source control" height="120">
 
-1. Here you first need to add the changed files to the commit. To do so, select the `+` icon next to `Changes` (appears when hovering).
+1. Here you first need to add the changed files to the commit. To do so, select the `+` icon next to `Changes` (appears when hovering)
 
     <img src="./media/Lab3/gitAdd.png" alt="Git add" height="120">
 
-1. Next, you should give the commit a meaningful message such as 'Added Proximity Placement Group to dependency pipeline' and can then click the checkmark symbol on the top to create the commit.
+1. Next, you should give the commit a meaningful message such as 'Added Proximity Placement Group to dependency pipeline' and can then click the checkmark symbol on the top to create the commit
 
     <img src="./media/Lab3/gitCommit.png" alt="Git commit" height="140">
 
-1. Finally, you can push the changes to the repository by selecting the blue `Publish Branch` button.
+1. Finally, you can push the changes to the repository by selecting the blue `Publish Branch` button
 
     <img src="./media/Lab9/gitpush.png" alt="Git push" height="80">
 
@@ -133,7 +133,7 @@ Usually, the dependency workflow would not run frequently, but only when new mod
 
 # Step 4 - What you will deploy
 
-Eventhough resources in the dependency workflow are needed for other resources to be successfully deployed, dependency resources are in turn subject to dependencies with each other. It is because of this that dependency resources are deployed in the following grouped order.
+In order to successfully deploy and test all modules in your desired environment some modules have to have resources deployed beforehand. Since also dependency resources are in turn subject to dependencies with each other, resources are deployed in the following grouped order.
 
 **First level resources**: resource groups leveraged by all modules. Once instance is deployed:
 - `validation-rg`: The resource group to which resources are deployed by default during the test deployment phase. This same resource group is also the one hosting the dependencies.
