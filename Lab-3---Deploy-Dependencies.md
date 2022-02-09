@@ -1,4 +1,4 @@
-In order to successfully deploy and test all modules in your desired environment some modules have to have resources deployed beforehand. In this lab you will deploy the modules' dependencies by manually triggering the **dependency pipeline**.
+In order to successfully deploy and test all modules in your desired environment some modules need to have resources deployed beforehand. In this lab you will deploy the modules' dependencies by manually triggering the **dependency pipeline**.
 
 ### _Navigation_
 - [Step 1 - Add a dependency](#step-1---add-a-dependency)
