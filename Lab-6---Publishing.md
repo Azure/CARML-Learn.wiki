@@ -188,7 +188,7 @@ For the next lab you will need a few more modules being published. To do so, pro
      - `Microsoft.MachineLearningServices/workspaces`
     > **Note:** For our purposes it is sufficient to only change the `version.json` file for the top-level resource type. In other words, you can ignore the child-modules.
     >
-    > **Note:** Make sure you safe the changes on each file
+    > **Note:** Make sure you save the changes on each file
 
 1. Next, push the changes the same way you did before (either via the UI, or PowerShell). VSCode should display you 6 changed files.
 
